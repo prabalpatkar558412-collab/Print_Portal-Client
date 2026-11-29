@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.next-e2e/
+.npm-cache/
+.test-runtime/
+.data/
+.env*
+!.env.example
+playwright-report/
+test-results/
+coverage/
+*.tsbuildinfo
+next-env.d.ts

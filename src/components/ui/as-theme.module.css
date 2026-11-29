@@ -1,0 +1,42 @@
+/* Shared AS Technology tokens for this login screen and future screens. */
+.theme {
+  --as-primary: #7367f0;
+  /* Accessible action shade for normal-size text on white and white button labels. */
+  --as-action: #6456d5;
+  --as-action-hover: #5546c2;
+  --as-background: #f5f6fa;
+  --as-surface: #fff;
+  --as-panel: #fafafe;
+  --as-ink: #25283d;
+  --as-body: #50586e;
+  --as-muted: #626a7d;
+  --as-border: #dce0ea;
+  --as-soft: #efedfd;
+  --as-success: #237956;
+  --as-danger: #b42336;
+  --as-radius: 12px;
+  --as-shadow: 0 12px 48px rgb(25 31 63 / 5%);
+  --as-space-1: 4px;
+  --as-space-2: 8px;
+  --as-space-3: 12px;
+  --as-space-4: 16px;
+  --as-space-6: 24px;
+  --as-space-8: 32px;
+  --as-space-10: 40px;
+  --as-space-12: 48px;
+  --as-space-16: 64px;
+  --as-font-small: 0.875rem;
+  --as-font-body: 1rem;
+  --primary: var(--as-action);
+  --primary-soft: var(--as-soft);
+  --text: var(--as-body);
+  --heading: var(--as-ink);
+  --muted: var(--as-muted);
+  --border: var(--as-border);
+  --input: var(--as-surface);
+  --card: var(--as-surface);
+  color: var(--as-body);
+  color-scheme: light;
+  font-family: var(--font-inter), Inter, Arial, sans-serif;
+  font-feature-settings: "cv11", "ss01";
+}
